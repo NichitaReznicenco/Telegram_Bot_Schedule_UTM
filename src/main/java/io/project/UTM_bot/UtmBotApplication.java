@@ -1,4 +1,4 @@
-package io.projekt.utm_bot;
+package io.project.UTM_bot;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

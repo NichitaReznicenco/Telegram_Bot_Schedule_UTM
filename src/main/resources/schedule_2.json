@@ -1,0 +1,3354 @@
+{
+  "MN-231": {
+    "Luni": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Bazele transmiterii de date Cretu V. 405"
+      },
+      "11.30-13.00": {
+        "Odd": "lab. ME Lupan Cr. 422",
+        "Even": "lab. CI Litra D. 406",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": "lab. ME Lupan Cr- 422",
+        "Even": "lab. CI Litra D. 406",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": "lab. BTD Cretu V. 427",
+        "Both": null
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "lab. PAE Cretu V. 427",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Programarea în electronică Verjbițchi V. 405"
+      },
+      "11.30-13.00": {
+        "Odd": "sem- PE Veribitchi V. 613",
+        "Even": "Ed- fizică",
+        "Both": null
+      },
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "lab- PE Maslova T 427",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Măsurări electronice Buzdugan A 405"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Circuite integrate Magariu N. 405"
+      },
+      "13.30-15.00": {
+        "Odd": "sem. CI Magariu N- 709",
+        "Even": null,
+        "Both": null
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "sem. DMNE Monaico E. 405",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": "c. Circuite integrate Magariu N. 405",
+        "Even": "c. DMNE Monaico E. 405",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. DMNE Monaico E. 405"
+      },
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": {
+        "Odd": "lab- DMNE Chiriac M- 420",
+        "Even": "lab- AC Cretu v 503",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": "lab. DMNE Chiriac M. 420",
+        "Even": "lab. AC Cretu V. 503",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitectura calculatorului Crețu V. 405"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea asistată în electronică Cretu V. 405"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "MN-232": {
+    "Luni": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Bazele transmiterii de date Cretu V. 405"
+      },
+      "11.30-13.00": {
+        "Odd": "lab. CI Litra D. 406",
+        "Even": "lab. ME Chiriac M. 422",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": "lab. CI Litra D. 406",
+        "Even": "lab. ME Chiriac M. 422",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": "lab. BTD Cretu V. 427",
+        "Even": null,
+        "Both": null
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": "lab. PAE Cretu V. 501",
+        "Even": null,
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Programarea în electronică Verjbițchi V. 405"
+      },
+      "11.30-13.00": {
+        "Odd": "Ed- fizică",
+        "Even": "sem- PE Veribitchi V. 613",
+        "Both": null
+      },
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Măsurări electronice Buzdugan A 405"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Circuite integrate Magariu N. 405"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "sem. CI Magariu N- 709",
+        "Both": null
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "sem. PE Maslova T. 513",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": "c. Circuite integrate Magariu N. 405",
+        "Even": "c. DMNE Monaico E. 405",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. DMNE Monaico E. 405"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. DMNE Monaico E. 709"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": {
+        "Odd": "lab- AC Cretu v 501",
+        "Even": "lab- DMNE Chiriac M- 420",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": "lab. AC Cretu V. 501",
+        "Even": "lab. DMNE Chiriac M. 420",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitectura calculatorului Crețu V. 405"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea asistată în electronică Cretu V. 405"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "IBM-231": {
+    "Luni": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "sem. AFU Ganenco A. 414",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. AFU Ganenco A. 414"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. ME Luoan Cr. 422"
+      },
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. PACDM Cretu V. 611"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. DMOE Litra D. 420"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. DMOE Litra D. 420"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Măsurări electronice Buzdugan A 405"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Circuite integrate Magariu N. 405"
+      },
+      "13.30-15.00": {
+        "Odd": "ed. fizică",
+        "Even": "sem. DMNE Buzdugan A. 404",
+        "Both": null
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": "c. Circuite integrate Magariu N. 405",
+        "Even": null,
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. DMNE Monaico E. 709"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar. BIDM Brînzž M- 422"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar. BIDM Brînzž M- 422"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "sem. CI Magariu N. 422",
+        "Both": null
+      },
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitectura calculatorului Crețu V. 405"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea asistată în electronică Cretu V. 405"
+      },
+      "15.15-16.45": {
+        "Odd": "lab- PACDM Cretu V- 427",
+        "Even": null,
+        "Both": null
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "EA-231": {
+    "Luni": {
+      "8.00-9.30": {
+        "Odd": "sem. DEEA Ababii N. 414",
+        "Even": "c. DEEA Ababii N. 414",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. DEEA Ababii N. 414"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. SCTD Cretu V. 709"
+      },
+      "13.30-15.00": {
+        "Odd": "c. SCTD Cretu V. 709",
+        "Even": "lab. PSE cretu V. 427",
+        "Both": null
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. LDH Sereacov A 414"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. PE Veribitchi V 405"
+      },
+      "11.30-13.00": {
+        "Odd": "lab- ME Lupan Cr. 422",
+        "Even": "Ed. fizică",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": "lab. ME Lupan Cr. 422",
+        "Even": null,
+        "Both": null
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Măsurări electronice Buzdugan A 405"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Circuite integrate Magariu N. 405"
+      },
+      "13.30-15.00": {
+        "Odd": "lab. CI Litra D. 406",
+        "Even": "lab- DEEA Bîrnaz A 422",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": "lab- CI Litra D. 406",
+        "Even": "lab- DEFA Bîrnaz A 422",
+        "Both": null
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": "lab. PE Maslova T. 427",
+        "Even": "lab. LDH Bîrnaz A 409",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": "c. Circuite integrate Magariu N. 405",
+        "Even": "lab. LDH Bîrnaz A 409",
+        "Both": null
+      },
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": "sem. CI Magariu N. 404",
+        "Even": "sem. PE Veribitchi V. 404",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. PAE Cretu V. 405"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "FAF-231": {
+    "Luni": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "LFA Cretu D. 113"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Formale și Automate Cojuhari l. 104"
+      },
+      "13.30-15.00": {
+        "Odd": "LFA Coiuhari l. 402",
+        "Even": "Proiect ELSD Coiuhari l.. Fistic C. 515",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": "Proiect ELSD Coiuhari l.. Fistic C. 515",
+        "Even": null,
+        "Both": null
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "AC Grosu O. 118"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Grosu O. 104"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": "Ed. fizică",
+        "Even": "Astafi V. 113",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "RC Astafi V. 113"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de Calculatoare Călin R. 104"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "AA Fistic Cr. 501"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza Agoritmilor Bagrin V. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect Ciorbă D. 201"
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TM Astafi V. 113"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Multimedia Braga V. 101"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD 115"
+      },
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "FAF-232": {
+    "Luni": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Formale și Automate Cojuhari l. 104"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "LFA Cretu D 401"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD Cretu D. 624"
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Grosu O. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "AC Grosu O. 113"
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": "TM Astafi V. 113",
+        "Even": null,
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": "LFA Coiuhari l- 118",
+        "Even": "Ed. fizică",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de Calculatoare Călin R. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD Caoitan P- 118/115"
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza Agoritmilor Bagrin V. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "AA Fistic Cr- 501"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD Caoitan P. 113"
+      },
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Multimedia Braga V. 101"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TM Astafi V. 113"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "RC Astafi V. 501"
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "FAF-233": {
+    "Luni": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "LFA Cretu D- 118"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD Catruc M. 623"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Formale și Automate Cojuhari l. 104"
+      },
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Martí": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": "TM Astafi V. 203",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Grosu O. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "RC Astafi V. 501"
+      },
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Miercuri": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": "LFA Coiuhari l. 402",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de Calculatoare Călin R. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "AA Fistic Cr. 113"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TM Astafi V. 118"
+      },
+      "18.45-20.15": null
+    },
+    "Joi": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza Agoritmilor Bagrin V. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD Brînzan L. 623"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Proiect ELSD Fistic C. 623"
+      },
+      "18.45-20.15": null
+    },
+    "Vineri": {
+      "8.00-9.30": null,
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Multimedia Braga V. 101"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Grosu O. 118"
+      },
+      "13.30-15.00": {
+        "Odd": "Ed. fizică",
+        "Even": null,
+        "Both": null
+      },
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "CR-231": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Ababii V. 214"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici Avansate de Programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Moraru V. 3-3 Aula Amdaris"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Seniusin A  628"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Bobicev V. 604"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Ababii V. 310"
+      }
+    },
+    "Miercuri": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "sem. TAP Osovschi M. 203",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TWeb Dubciuc D. 215"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PDP Munteanu S. 628"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TAP Osovschi M. 628"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Moraru V. 3-3 Aula Amdaris"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea cu dispozitive programabile Sudacevschi V. 101"
+      },
+      "13.30-15.00": {
+        "Odd": "sem. AC Ababii V. 224",
+        "Even": "Ed. Fizica",
+        "Both": null
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Seniusin A. 628"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea circuitelor numerice Sudacevschi V. 101"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PCN Munteanu S. 628"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "CR-232": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TAP Osovschi M. 217"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici Avansate de Programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Moraru V. 3-3 Aula Amdaris"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": "sem. TAP Osovschi M. 201",
+        "Even": null,
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Bobicev V. 604"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Ababii V. 310"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Ababii V. 114"
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Seniusin A. D-01-03"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PCN Munteanu S. 62R"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PDP Munteanu S. 628"
+      }
+    },
+    "Joi": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Moraru V. 3-3 Aula Amdaris"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea cu dispozitive programabile Sudacevschi V. 101"
+      },
+      "13.30-15.00": {
+        "Odd": "Ed. Fizica",
+        "Even": "sem. Ababii V. 224",
+        "Both": null
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TWeb Dubciuc D. 114"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea circuitelor numerice Sudacevschi V. 101"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Seniusin A. 114"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "RM-231": {
+    "Luni": {
+      "9.45-11.15": {
+        "Odd": "sem. TAP Osovschi M. 505",
+        "Even": "c. ME Nuca I. 505",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. ME Nuca I. 505"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici Avansate de Programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Moraru V. 3-3 Aula Amdaris"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": "lab. BR Lunau I. 3-011",
+        "Even": null,
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TAP Osovschi M. 3-011"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Ababii V. 310"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "Ed. Fizica",
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. BRM Coiocaru V. 201"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Seniusin A. 516"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PCN Munteanu S. 217"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Moraru V. 3-3 Aula Amdaris"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea cu dispozitive programabile Sudacevschi V. 101"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PDP Munteanu S. 217"
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Ababii V. 214"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. ME Grusac L. 515"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea circuitelor numerice Sudacevschi V. 101"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "CR-233": {
+    "Luni": {
+      "9.45-11.15": {
+        "Odd": "Ed. Fizica",
+        "Even": "sem. AC Ababii V. 224",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TAP Rotaru L 401"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PDP Osovschi M. 217"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TWeb Dubciuc D. 628"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "sem. TAP Osovschi M. 201",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TWeb Rohicev V. 604"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Ababii V. 310"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. PCN Munteanu S. 214"
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Strună V. 3-011"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TAP Osovschi M. 217"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. RC Ganea I. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TSI Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea cu dispozitive programabile Sudacevschi V. 101"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Ababii V. 214"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Proiectarea circuitelor numerice Sudacevschi V. 101"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Kapusteanschi M. 215"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "AI-231": {
+    "Luni": {
+      "9.45-11.15": {
+        "Odd": "lab. SED Palamarciuc N. 518",
+        "Even": "c. ME Nucă I. 505",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. ME Nucă I. 505"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "Ed. Fizica",
+        "Both": "lab. PDP Osovschi M. 217"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TWeb Dubciuc D. 628"
+      }
+    },
+    "Martí": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": "c. CI Moraru D. 505",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. CI Moraru D. 505"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. CI Berahii I. 524"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Zalesciuc M. 518"
+      }
+    },
+    "Miercuri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. SED Coiuhari l. 505"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TSA Izvoreanu R. 505"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSA Potloa M. 3-011"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": "sem. TSA Izvoreanu B. 512",
+        "Both": null
+      }
+    },
+    "Joi": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Iah. AC Secrieru A 518"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. SO Besliu V. 505"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. SO Besliu V. 518"
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Iah- ME Grusac L. 515"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de Calculatoare Bolun l. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Astafi V. 623"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "SI-231": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TWeb Potloa M. 516"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Alexei A 518"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AC Secrieru A 518"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și modelarea sistemelor Melnic R. 5-1"
+      },
+      "9.45-11.15": {
+        "Odd": "c. Analiza și modelarea sistemelor Melnic R. 5-1",
+        "Even": "c. Tehnologii Web Antohi l. 5-1",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AMS Toma O. 518"
+      },
+      "13.30-15.00": {
+        "Odd": "Ed. Fizica",
+        "Even": null,
+        "Both": null
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Zalesciuc M. 518"
+      }
+    },
+    "Miercuri": {
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Anłdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris"
+      }
+    },
+    "Joi": {
+      "11.30-13.00": {
+        "Odd": "sem. CSI Bulai l. 519",
+        "Even": "sem- LFA Duca L- 512",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cadrul legal al SI Bulai l. 405"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje formale și automate finite Duca L. 3-3 Aula Arndaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- RC Zalesciuc M- 51R"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de Calculatoare Bolun l. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Astafi V. 623"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "SI-232": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Secrieru A 516"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Alexei A 516"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Zalesciuc M. 516"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și modelarea sistemelor Melnic R. 5-1"
+      },
+      "9.45-11.15": {
+        "Odd": "c. Analiza și modelarea sistemelor Melnic R. 5-1",
+        "Even": "c. Tehnologii Web Antohi l. 5-1",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TWeb Potloa M. 516"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AMS Toma O. 720"
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Astafi V. 512"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Anłdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris"
+      }
+    },
+    "Joi": {
+      "11.30-13.00": {
+        "Odd": "sem LFA Duca L 203",
+        "Even": "sem- CSI Bulai 1. 519",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cadrul legal al SI Bulai l. 405"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje formale și automate finite Duca L. 3-3 Aula Arndaris"
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": "Ed. Fizica",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de Calculatoare Bolun l. 3-3 Aula Amdaris"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "AI-232": {
+    "Luni": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": "c. ME Nucă I. 505",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. ME Nucă I. 505"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSA   Potloa M. 524"
+      },
+      "15.15-16.45": {
+        "Odd": "sem. SED Palamarciuc N 524",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Martí": {
+      "11.30-13.00": {
+        "Odd": "Ed. Fizica",
+        "Even": "c. CI Moraru D. 505",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. CI Moraru D. 505"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de Calculatoare Colesnic V. 3-3 Aula Amdaris"
+      }
+    },
+    "Miercuri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. SED Coiuhari l- 505"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TSA Izvoreanu B. 505"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Kanusteanschi M. 516"
+      },
+      "15.15-16.45": {
+        "Odd": "sem- TSA Izvoreanu B. 512",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. RC Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- SO Besliu V. 501"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- SO Besliu V. 501"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- CI Berahii I- 524"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. ME Grusac L 515"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Colesnic V. 516"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "SI-233": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "0.5 ar AC Colesnic V- 503"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "0.5 ar AC Colesnic V- 503"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c- AMS Melnic R. 104"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. TWeb Antohi l- 104",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "9.45-11.15": {
+        "Odd": "sem. LFA Scorohodova T. 623",
+        "Even": "c- AMS Melnic R. 104",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar AMS Leah E. D-04 2) lab- 0.5 ar TWeb Leah A. 503"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar AMS Leah E. D-04 2) lab- 0.5 ar TWeb Leah A. 503"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de Calculatoare Colesnic V. 3-3 Aula Amdaris"
+      }
+    },
+    "Miercuri": {
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar TSI Dubciuc D. 112 2) lab- 0.5 ar RC Kanusteanschi M- 214"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar TSI Dubciuc D. 112 2) lab- 0.5 ar RC Kanusteanschi M- 214"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. RC Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c- TSI Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Leah E. 623"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. CSI Bulai l. 405"
+      },
+      "15.15-16.45": {
+        "Odd": "c. CSI Bulai l. 405",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": "Ed. Fizica",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c- LFA Scorohodova T- 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TWeb Antohi l. 104"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-231": {
+    "Luni": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- AMS Sava N- 501 2) lab. 0.5 ar. AC Secrieru A 501"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- AMS Sava N- 501 2) lab. 0.5 ar. AC Secrieru A 501"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Sava N. 623"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1"
+      },
+      "9.45-11.15": {
+        "Odd": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1",
+        "Even": "c. Tehnologii Web Antohi l. 5-1",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. RC Vinari A D-02"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. RC Vinari A D-02"
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Duca L 402"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Arndaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris"
+      }
+    },
+    "Joi": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- TSI Tocan A- 513 2) lab- 0.5 ar. TWeb Potloa M. 513"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- TSI Tocan A- 513 2) lab- 0.5 ar. TWeb Potloa M. 513"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Fomale și Automate Duca L. 3-3 Aula Amdaris"
+      }
+    },
+    "Vineri": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "0.5ar- lab. LFA Duca L 502"
+      },
+      "9.45-11.15": {
+        "Odd": "Ed. fizică",
+        "Even": "sem. AMS Sava N. 624",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Retele de calculatoare Bolun l. 3-3 Aula Amdaris"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-232": {
+    "Luni": {
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AMS Sava N. 501"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Tocan A 518"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1"
+      },
+      "9.45-11.15": {
+        "Odd": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1",
+        "Even": "c. Tehnologii Web Antohi l. 5-1",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Duca L. 623"
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Sava N. 224"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Secrieru A 203"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Arndaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris"
+      }
+    },
+    "Joi": {
+      "13.30-15.00": {
+        "Odd": "lab. LFA Duca L 502",
+        "Even": "sem. AMS Sava N 203",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Fomale și Automate Duca L. 3-3 Aula Amdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- TWeb Bînzari I- 516"
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Vinari A 628"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Retele de calculatoare Bolun l. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": "Ed. Fizica",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-233": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "Ed. Fizica'),",
+        "Both": null
+      },
+      "15.10-16.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lah. TSI Tocan A 502'),"
+      },
+      "16.50-18.20": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TWeb Rusu Cr- 628'),"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1'),"
+      },
+      "9.40-11.10": {
+        "Odd": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1'),",
+        "Even": "c. Tehnologii Web Antohi l. 5-1'),",
+        "Both": null
+      },
+      "11.20-12.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "Jab. AC Secrieru A 513'),"
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AMS Sava N. 214'),"
+      },
+      "15.10-16.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Arndaris'),"
+      },
+      "16.50-18.20": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris'),"
+      }
+    },
+    "Joi": {
+      "15.10-16.40": {
+        "Odd": "sem. AMS Sava N 203'),",
+        "Even": "lab. LFA Duca L 502'),",
+        "Both": null
+      },
+      "16.50-18.20": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Fomale și Automate Duca L. 3-3 Aula Amdaris'),"
+      }
+    },
+    "Vineri": {
+      "9.40-11.10": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Duca L 402'),"
+      },
+      "11.20-12.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Retele de calculatoare Bolun l. 3-3 Aula Amdaris'),"
+      },
+      "15.10-16.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- RC Gatman l. 513'),"
+      },
+      "16.50-18.20": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Rusu Cr. 512"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-234": {
+    "Luni": {
+      "11.20-12.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Maadei O. 502'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Duca L. 630'),"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1'),"
+      },
+      "9.40-11.10": {
+        "Odd": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1'),",
+        "Even": "c. Tehnologii Web Antohi l. 5-1'),",
+        "Both": null
+      },
+      "11.20-12.50": {
+        "Odd": "Ed. fizică'),",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Arndaris'),"
+      },
+      "15.10-16.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris'),"
+      },
+      "16.50-18.20": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- TWeb Rusu Cr- 214'),"
+      }
+    },
+    "Joi": {
+      "11.20-12.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AMS Sava N. 502'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Secrieru A 516'),"
+      },
+      "15.10-16.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Fomale și Automate Duca L. 3-3 Aula Amdaris'),"
+      },
+      "16.50-18.20": {
+        "Odd": "lab. LFA Duca L 114'),",
+        "Even": "sem. AMS Sava N. 203'),",
+        "Both": null
+      }
+    },
+    "Vineri": {
+      "9.40-11.10": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Gatman l. 518'),"
+      },
+      "11.20-12.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Retele de calculatoare Bolun l. 3-3 Aula Amdaris'),"
+      },
+      "15.10-16.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Rusu Cr. 630"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-235": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Maadei O. 628"
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Duca L. 630"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Sava N."
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1"
+      },
+      "9.40-11.10": {
+        "Odd": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1",
+        "Even": "c. Tehnologii Web Antohi l. 5-1",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AMS Sava N. 502"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AC Secrieru A- 513"
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "Ed. Fizica",
+        "Both": null
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Arndaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris"
+      }
+    },
+    "Joi": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Gatman l. 622"
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Fomale și Automate Duca L. 3-3 Aula Amdaris"
+      },
+      "17.00-18.30": {
+        "Odd": "sem. AMS Sava N. 203",
+        "Even": "lab. LFA Duca L 114",
+        "Both": null
+      },
+      "18.35-20.05": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- TWeb Bînzari l- 513"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Retele de calculatoare Bolun l. 3-3 Aula Amdaris"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-236": {
+    "Luni": {
+      "7.30-9.00": {
+        "Odd": null,
+        "Even": "lab. LFA Duca L 518",
+        "Both": null
+      },
+      "9.10-10.40": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Duca L. 630"
+      },
+      "11.00-12.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Alexei A 628"
+      }
+    },
+    "Martí": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1"
+      },
+      "9.40-11.10": {
+        "Odd": "c. Analiza și Modelarea Sistemelor Melnic R. 5-1",
+        "Even": "c. Tehnologii Web Antohi l. 5-1",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TWeb Bînzari l. 501"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AMS Sava N 501"
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": "Ed. Fizica",
+        "Even": null,
+        "Both": null
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 3-3 Aula Arndaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 3-3 Aula Amdaris"
+      }
+    },
+    "Joi": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Bînzari l. 623"
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje Fomale și Automate Duca L. 3-3 Aula Amdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AC Secrieru A. 513"
+      },
+      "18.35-20.05": {
+        "Odd": null,
+        "Even": null,
+        "Both": "tab. RC Zalesciuc M. 518"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": "sem- AMS Sava N. 624",
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Postovan D. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Retele de calculatoare Bolun l. 3-3 Aula Amdaris"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "FI-231": {
+    "Martí": {
+      "9.40-11.10": {
+        "Odd": "Ed. fizică'),",
+        "Even": "c. TWeb Antohi l. 5-1'),",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. AC Zaooroian S. 618'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AC Zanoroian S. 618'),"
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. RC Moraru V. 618'),"
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- RC Astati V- 618'),"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TWeb Antohi l. 3-3 Aula Amdaris'),"
+      }
+    },
+    "Joi": {
+      "12.00-13.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. TSI Moraru V- 618'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Moraru V. 618'),"
+      },
+      "15.20-16.50": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. LFA Duca L. 3-3 Aula Amdaris'),"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": "lab- LFA Duca L- 618'),",
+        "Even": "lab TWeb Potloa M. 618'),",
+        "Both": "sem. LFA Duca L 402'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "lab TWeb Potloa M. 618'),",
+        "Both": null
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "C. AMS Cazac M. 618'),"
+      },
+      "9.40-11.10": {
+        "Odd": "C. AMS Cazac M. 618'),",
+        "Even": "sem. AMS Cazac M. 618'),",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab_ AMS Cazac M. 618'),"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Cazac M- 61R"
+      }
+    }
+  },
+  "TI-237": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": "sem. AMS Leah E. 624",
+        "Even": null,
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și modelarea Sistemelor Melnic R. 104"
+      },
+      "17.00-18.30": {
+        "Odd": "ed. fizică",
+        "Even": "c. Tehnologii Web Antohi l. 104",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea Sistemelor Melnic R. 101",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar LFA Cernei l- 619"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Scorohodova T- 630"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Colesnic V. 3-3 Aula Amdaris"
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Leah A- 607"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab 0.5 ar AMS Leah E. 502 2) lab- 0.5 ar TWeb Leah A 502"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab 0.5 ar AMS Leah E. 502 2) lab- 0.5 ar TWeb Leah A 502"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar RC Ganea l. 114"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar RC Ganea l. 114"
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar TSI Strună V. 513 2) lab. 0.5 ar AC Colesniuc V. 513"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar TSI Strună V. 513 2) lab. 0.5 ar AC Colesniuc V. 513"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje formale și automate finite Scorohodova T. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 104"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-238": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- TWeb Leah A 513"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și modelarea Sistemelor Melnic R. 104"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Tehnologii Web Antohi l. 104",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "9.45-11.15": {
+        "Odd": "ed. Fizica",
+        "Even": "c. Analiza și modelarea Sistemelor Melnic R. 101",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Colesnic V. 628"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AMS Cernei I- 628"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Colesnic V. 3-3 Aula Amdaris"
+      }
+    },
+    "Miercuri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Kanusteanschi M- 513"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TSI Dubciuc D- 513"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": "sem. AMS Cernei l. 512",
+        "Even": "lab. LFA Cernei l. 516",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Cernei l. 512"
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Scorohodova T. 519"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje formale și automate finite Scorohodova T. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 104"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "TI-239": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": "lab- LFA Cernei l. 518",
+        "Even": null,
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": "sem. AMS Cernei l. 512",
+        "Even": "ed. fizică",
+        "Both": null
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Analiza și modelarea Sistemelor Melnic R. 104"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Tehnologii Web Antohi l. 104",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea Sistemelor Melnic R. 101",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LFA Scorohodova T. 607"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AC Colesnic V. 516"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Arhitecturi de calculatoare Colesnic V. 3-3 Aula Amdaris"
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Kanusteanschi M- 518"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "TSI Dubciuc D- 513"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": "lab. TWeb Leah A 110",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AMS Cernei l. 110"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "MRSTWeb Cernei l. 512"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Limbaje formale și automate finite Scorohodova T. 104"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii Web Antohi l. 104"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "IA-231": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici avansate de programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Moraru V. 3-3 Aula Amdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea sistemelor Melnic R. 6-2 Aula Henri Coandă",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. RC Seniusin A 215"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. RC Seniusin A 215"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. PI Galban E. 624"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cercetări operaționale Moraru V. 6-2 Aula Henri Coandă"
+      },
+      "17.00-18.30": {
+        "Odd": "c. Procesarea informației Bobicev V. 6-2 Aula Henri Coandă",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar- TAP Gutu M. 214"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar- TAP Gutu M. 214"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Lingvistica computațională Braniște R. 614"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Învățarea automată Bobicev V. 6-2 Aula Henri Coanda"
+      }
+    },
+    "Joi": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Moraru V. 3-3 Aula Amdaris"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem- LC Braniste R. 624"
+      }
+    },
+    "Vineri": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- AMS Toma O. D-02 2) lab. 0.5 ar. TSI Dubciuc D- D-04"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- AMS Toma O. D-02 2) lab. 0.5 ar. TSI Dubciuc D- D-04"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5. ar. CO Moraru V."
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": "Ed. fizică",
+        "Both": null
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "IA-232": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici avansate de programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Moraru V. 3-3 Aula Amdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea sistemelor Melnic R. 6-2 Aula Henri Coandă",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": "Ed. Fizica",
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LC Braniste R. 607"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cercetări operaționale Moraru V. 6-2 Aula Henri Coandă"
+      },
+      "17.00-18.30": {
+        "Odd": "c. Procesarea informației Bobicev V. 6-2 Aula Henri Coandă",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Lingvistica computațională Braniște R. 614"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Învățarea automată Bobicev V. 6-2 Aula Henri Coanda"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar. TAP Gutu M- D-03 2) lab. 0.5 ar. RC Seniusin A D-01"
+      },
+      "18.45-20.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar. TAP Gutu M- D-03 2) lab. 0.5 ar. RC Seniusin A D-01"
+      }
+    },
+    "Joi": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Moraru V. 3-3 Aula Amdaris"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar. TSI Dubciuc D. 214 2) lab- 0.5 ar- AMS Toma O. 608"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab. 0.5 ar. TSI Dubciuc D. 214 2) lab- 0.5 ar- AMS Toma O. 608"
+      }
+    },
+    "Vineri": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- 0.5 ar. CO Moraru V 112"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TA Melinte L. 011"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. Pl Golban E. 718"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "SD-231": {
+    "Luni": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici avansate de programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Moraru V. 3-3 Aula Amdaris"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea sistemelor Melnic R. 6-2 Aula Henri Coandă",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TAP Gutu M. 217"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Dubciuc D. 217"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cercetări operaționale Moraru V. 6-2 Aula Henri Coandă"
+      },
+      "17.00-18.30": {
+        "Odd": "c. Procesarea informației Bobicev V. 6-2 Aula Henri Coandă",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": "Ed. fizică",
+        "Even": null,
+        "Both": null
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. ASVD Marusic G. 604"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Învățarea automată Bobicev V. 6-2 Aula Henri Coanda"
+      }
+    },
+    "Joi": {
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Moraru V. 3-3 Aula Amdaris"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. Pl Golban E. 624"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TA Alexei V. 628"
+      }
+    },
+    "Vineri": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": "lab. CO Moraru V. 214",
+        "Both": null
+      },
+      "9.45-11.15": {
+        "Odd": "lab. ASD Melinte L 114",
+        "Even": "sem. ASD Melinte L 718",
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. AMS Toma O. 215"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. RC Seniusin A 215"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "IA-233": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici avansate de programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- TA Alexei V . 502"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. PI Alexei V. 401"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea sistemelor Melnic R. 6-2 Aula Henri Coandă",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. TSI Kapusteanschi M. 201"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. TSI Kapusteanschi M. 201"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cercetări operaționale Moraru V. 6-2 Aula Henri Coandă"
+      },
+      "17.00-18.30": {
+        "Odd": "c. Procesarea informației Bobicev V. 6-2 Aula Henri Coandă",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "9.45-11.15": {
+        "Odd": "Ed. fizică",
+        "Even": null,
+        "Both": null
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. LC Braniste R"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. LC Braniste R. 614"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Învățarea automată Bobicev V. 6-2 Aula Henri Coanda"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. RC Kapusteanschi M. 201"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. RC Kapusteanschi M. 201"
+      }
+    },
+    "Vineri": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. 0.5 ar. CO Buzurniuc St. 214"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- AMS Toma O. 518 2) lab. 0.5 ar. TAP Bucicovschi E 112"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "1) lab- 0.5 ar- AMS Toma O. 518 2) lab. 0.5 ar. TAP Bucicovschi E 112"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  },
+  "SD-232": {
+    "Luni": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnici avansate de programare Rotaru L. 3-3 Aula Amdaris"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "sem. Pl Golban E. 224"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab- AMS Toma O. 110"
+      },
+      "17.00-18.30": {
+        "Odd": null,
+        "Even": "c. Analiza și modelarea sistemelor Melnic R. 6-2 Aula Henri Coandă",
+        "Both": null
+      }
+    },
+    "Martí": {
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "tab. TAP Bucicovschi E- 518"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Cercetări operaționale Moraru V. 6-2 Aula Henri Coandă"
+      },
+      "17.00-18.30": {
+        "Odd": "c. Procesarea informației Bobicev V. 6-2 Aula Henri Coandă",
+        "Even": null,
+        "Both": null
+      }
+    },
+    "Miercuri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TA Bobicev V- 608"
+      },
+      "13.30-15.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. ASVD Marusic G. 604"
+      },
+      "15.15-16.45": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Învățarea automată Bobicev V. 6-2 Aula Henri Coanda"
+      }
+    },
+    "Joi": {
+      "8.00-9.30": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Rețele de calculatoare Ganea l. 6-2 Aula Henri Coandă"
+      },
+      "9.45-11.15": {
+        "Odd": null,
+        "Even": null,
+        "Both": "c. Tehnologii ale securității informaționale Alexei A 6-2 Aula Henri Coandă"
+      },
+      "11.30-13.00": {
+        "Odd": "lab. ASD Melinte L- 112",
+        "Even": "sem. ASD Melinte L- 203",
+        "Both": null
+      }
+    },
+    "Vineri": {
+      "11.30-13.00": {
+        "Odd": null,
+        "Even": null,
+        "Both": "lab. TSI Kaousteanschi M. 217"
+      },
+      "13.30-15.00": {
+        "Odd": "Ed. fizică",
+        "Even": "lab. CO Buzurniuc St. 214",
+        "Both": "lab. TSI Kaousteanschi M. 217"
+      }
+    },
+    "Sâmbătă": {
+      "8.00-9.30": null,
+      "9.45-11.15": null,
+      "11.30-13.00": null,
+      "13.30-15.00": null,
+      "15.15-16.45": null,
+      "17.00-18.30": null,
+      "18.45-20.15": null
+    }
+  }
+}

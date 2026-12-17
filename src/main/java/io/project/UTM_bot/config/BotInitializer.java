@@ -1,12 +1,13 @@
-package io.projekt.utm_bot.config;
+package io.project.UTM_bot.config;
 
-import io.projekt.utm_bot.service.TelegramBot;
+import io.project.UTM_bot.service.TelegramBot;
+import org.springframework.boot.context.event.ApplicationReadyEvent;
+import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;
 import org.telegram.telegrambots.meta.TelegramBotsApi;
 import org.telegram.telegrambots.meta.exceptions.TelegramApiException;
 import org.telegram.telegrambots.updatesreceivers.DefaultBotSession;
 
-import javax.annotation.PostConstruct;
 
 @Component
 public class BotInitializer {
@@ -17,7 +18,7 @@ public class BotInitializer {
         this.bot = bot;
     }
 
-    @PostConstruct //
+    @EventListener(ApplicationReadyEvent.class)
     public void init() throws TelegramApiException {
         TelegramBotsApi telegramBotsApi = new TelegramBotsApi(DefaultBotSession.class);
         try {

@@ -1,4 +1,4 @@
-package io.projekt.utm_bot;
+package io.project.UTM_bot;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

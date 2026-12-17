@@ -1,0 +1,3444 @@
+{
+    "CR-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SM Spatari A. 201"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea de sistem și de rețea Moraru V. 101"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PSR Seniusin A. 214"
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "SO Rotaru L. 214"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme de operare Rotaru L. 101"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea software Cărbune V. 101"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": "sem. PAC Cretu V. 501",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Proiectarea asistată de calculator Crețu V. 614"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Inteligentă artificială Bumbu T. 310"
+            },
+            "15.15-16.45": {
+                "Odd": "sem. IA Bumbu T. 224",
+                "Even": null,
+                "Both": null
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Crucerescu C. Burbulea R 401"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Iab. IA Zmeu M. 707"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Crucerescu C./Burbulea R. 104"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. SM Calmîcov l. 224"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme cu microprocesoare Calmîcov l. 101"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. TS Cărbune V. 215"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "CR-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SM Spatari A. 217"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SO Seniusin A. 202"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea de sistem și de rețea Moraru V. 101"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. IA Zmeu M. 628"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme de operare Rotaru L. 101"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea software Cărbune V. 101"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": "sem. IA Zmeu M. 224",
+                "Both": null
+            },
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": "sem. PAC Chiriac M. 501",
+                "Even": null,
+                "Both": null
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PSR Seniusin A. 217"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Proiectarea asistată de calculator Crețu V. 614"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Inteligentă artificială Bumbu T. 310"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreprenoriat Crucerescu C. Burbulea R 401"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Crucerescu C./Burbulea R. 104"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. TS Cărbune V. 203"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme cu microprocesoare Calmîcov l. 101"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. SM Calmîcov l. 203"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "CR-223": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PSR Seniusin A. 214"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SO Kapusteanschi M. 513"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea de sistem și de rețea Moraru V. 101"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme de operare Rotaru L. 101"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea software Cărbune V. 101"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. IA Golban E 114"
+            },
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": null
+            },
+            "9.45-11.15": {
+                "Odd": "sem. PAC Chiriac M. 501",
+                "Even": null,
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Proiectarea asistată de calculator Crețu V. 614"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Inteligentă artificială Bumbu T. 310"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. TS Cărbune V. 011"
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": "sem. IA Golban E 201",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PM Calmîcov l. 224"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PM Calmîcov I. 011"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreprenoriat Bogdanova S. Mîrza S. 401"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme cu microprocesoare Calmîcov l. 101"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Bogdanova S. Mîrza S. 6-2"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "RM-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. IRI\nAbabi V.\n214"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "1 lab. 0,5 g, SM\nSpatari A.\n011\n2 lab. 0,5 g, TA\nGolean E.\n217"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "1 lab. 0,5 g, SM\nSpatar I A.\n011\n2 lab. 0,5 g, TA\nGolean E.\n217"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SO\nSenujian A.\n011"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. SRL\nBragareanu A.\nFablab"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. SRI\nBrăgăreno A.\nFablab"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "P.M30\nCiobanu R.\n6-414A"
+            },
+            "17:00-18:30": {
+                "Odd": "PM3D\nCiboună R\n6-414A",
+                "Even": null,
+                "Both": null
+            },
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": "sem. IA\nGolban E\n607",
+                "Even": null,
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antroporeziat   \nCuoresearu C.  \nBurbulea R.  \n104"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Șem. Antrenorat C. Crucegesu C.\nBurbulea R. 401"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. SM\nCalmoiov L.\n224"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. iii\nAbabli Y.\n224"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Șem. Antrep.\nGumeniucl.\nMunteanu T.\n202"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab PR\nElena F. \n501"
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TMMP\nCebotari D.\n224"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP\nCălărașovschi A. 224"
+            },
+            "15.15-16.45": {
+                "Odd": "TMPP  \nCebotari D.  \n224",
+                "Even": "TM PP\nCebotari D\n215",
+                "Both": null
+            },
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "tab. PS\nCază C\n501"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și Mecanisme de proiect Pr. Prog.\nPostari A.\n6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de date 2\nSaramonic D.\n3-3 Aula Amdaris"
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": "bb. Bb\nGrosu o.\n501",
+                "Even": "bd\nGrosu O.\n630",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": "sem. BD Grosu O. 201",
+                "Even": "lab. BD Grosu O. 201",
+                "Both": null
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antrep Munteanu Ț. Gumeniuc I. 104"
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TMPP Cebotari D. 512"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Crîianovschi A. 512"
+            },
+            "17.00-18.30": {
+                "Odd": "sem. TMpp Cebotari D. 512",
+                "Even": "lab. TMPP Cebotari D. 512",
+                "Both": null
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. IA Rusu M. 518"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și Mecanisme de proiect Pr. Prog.\nPostaru A.\n6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de date 2\nSaramonic D.\n3-3 Aula Amdaris"
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PR Mîtu C. 215"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Cazac A. 516"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-223": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antrep Munteanu D. Gumeniuc I. 202"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Cazac A. 405"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": {
+                "Odd": "sem. TMPP Bîtca E 202",
+                "Even": "lab. TMPP E 501",
+                "Both": null
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TMpp Bîtca E 501"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Crîianovschi A 707"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": "lab. BD Buza D. 622",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": "lab. BD Buza D. 622",
+                "Both": null
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și Mecanisme de proiect Pr. Prog.\nPostaru A.\n6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de date 2\nSaramonic D.\n3-3 Aula Amdaris"
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. IA Rusu M. 217"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PR Bîtcă E 505"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-224": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antrep. Gumeniuc l. Munteanu D. 614"
+            },
+            "13.30-15.00": {
+                "Odd": "sem. BD Buza D. 201",
+                "Even": "lab. BD Buza D. 201",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Potloa M. 611"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Vinari A. 516"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. TMPP Bîtca E 519"
+            },
+            "13.30-15.00": {
+                "Odd": "Jab. TMPP Bîtca E 519",
+                "Even": "sem. TMPP Bîtca E 519",
+                "Both": null
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și Mecanisme de proiect Pr. Prog.\nPostaru A.\n6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de date 2\nSaramonic D.\n3-3 Aula Amdaris"
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Bitca E. 518"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. IA Rusu M. 614"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-225": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": "Jab. BD Buza D. 51",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": "sem. TMPP Scrob S. 614",
+                "Even": "lab. TMPP Scrob S. 614",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. TMPP Scrob S. 623"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "IA Rusu V. 011"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreo Munteanu T. Gumeniuc l. 614"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Vinari A. 513"
+            },
+            "17.00-18.30": {
+                "Odd": "sem. BD Buza D. 513",
+                "Even": null,
+                "Both": null
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Potloa M. 513"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și Mecanisme de proiect Pr. Prog.\nPostaru A.\n6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de date 2\nSaramonic D.\n3-3 Aula Amdaris"
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Gatman l. 512"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-226": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": {
+                "Odd": "Jab. BD Gîrdei D. 513",
+                "Even": "sem. BD Gîrdei D. 513",
+                "Both": null
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. IA Rusu V. 217"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreo Munteanu T. Gumeniuc l. 405"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": "sem. TMPP Scrob S. 503",
+                "Even": "lab. TMPP Scrob S. 503",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TMPP Scrob S. 503"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și Mecanisme de proiect Pr. Prog.\nPostaru A.\n6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de date 2\nSaramonic D.\n3-3 Aula Amdaris"
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PR Gatman I. 630"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Prisacaru A. 604"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PS Cazac A. 516"
+            }
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "SI-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "IA Rusu V. 513"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat \nGumeniciu L. Munteanu L.\n3-3 Aula Amaris"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. MASI Nirca D. 518"
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antrep Munteanu T. Gumeniuc l. 201"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PMA Mitu C. 502"
+            },
+            "18.45.20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Managementul și auditul Sl Bulai 401"
+            }
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici de inginerie inversă Catanoi M. 505"
+            },
+            "17:00-18:30": {
+                "Odd": "lab. TII Catanoi M. 501",
+                "Even": "sem. MAI Bulai R 505",
+                "Both": null
+            },
+            "18.45-20.15": {
+                "Odd": "sem TII Catanoi M. 505",
+                "Even": null,
+                "Both": null
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Mitu C. 720"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Vinari A. 720"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program  \nprinsă în A.  \n6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea  \nCojoacă U.S.  \n3-4 Aula Amfiteatru"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": "c. Programe malițioase și răspuns Ia incidente Putere A. 505",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. inteligența artificială\nRusul M.\n3-3 Aula Amadeus"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "SI-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "C. IA Astafi V. 104"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Bogdanova S. Mîrza S. 203"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "MASI Nirca D. 503"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PMA Mîtu C. 608"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. TPD Scorohodova T. 104"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. PR Poduchin V. 104"
+            },
+            "18.45.20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Managementul și auditul Sl Bulai 401"
+            }
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici de inginerie inversă Catanoi M. 505"
+            },
+            "17:00-18:30": {
+                "Odd": "sem. MAI Bulai R 505",
+                "Even": "lab. TII Catanoi M. 501",
+                "Both": null
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": "sem. TII Catanoi M. 505",
+                "Both": null
+            }
+        },
+        "Joi": {
+            "8:00-9:30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. TPP   Scorohodova T. 519"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. IA Astafi V. 519"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Makeev N. 519"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": "c. Programe malițioase și răspuns Ia incidente Putere A. 505",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea somnului\nPodorcn L.\n33 Aula Amaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Boadanova S. Mîrza S. 6-2"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "FI-221": {
+        "Luni": {
+            "8:00-9:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Vinari A. 618"
+            },
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PS Cazac A. 618"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "IA Rusu V. 618"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Gatman I. 618"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Puțuntean N. Tekwill"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Puțuntean N. Tekwill"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Puțuntean N. Tekwill"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. ȚMPS Scrob S. 618"
+            },
+            "17.00-18.30": {
+                "Odd": "sem. Bulai R 622",
+                "Even": "lab. BD Bulai R 622",
+                "Both": null
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Putuntean N. Tekwill"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Putuntean N. Tekwill"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Putuntean N. Tekwill"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. TMPS Postaru A. 6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Saranciuc D. 3-3 Aula Am daris"
+            }
+        },
+        "Joi": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Putuntean N. Tekwill"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Putuntean N. Tekwill"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Putuntean N. Tekwill"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. TPP Prisacaru A. 6-2 Aula Henri Coandă"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c.PR Coiocaru S. 3-3 Aula Am daris"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": "sem. TMPS Scrob S. 201",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea semnalelor Fiodorov I. 3-3 Aula Amdaris"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. IA Rusu M. 3-3 Aula Amdaris"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "AI-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PATR Palamarciuc N."
+            },
+            "13.30-15.00": {
+                "Odd": "c. SM Moraru D. 519",
+                "Even": "sem. AM Cazac A. 519",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. PATR Morau D. 519"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Gumeniuc l. Munteanu T. 3-3 Aula Am daris"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. SIC Coiuhari l. 524"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antrep Munteanu T. Gumeniuc l.405"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SM Palamarciuc N. 524"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SIC Berahii l. 524"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. SM Moraru D. 524"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. AM Coiuhari l. 524"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. AM Cazac A. 526"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. PS Cazac A. 524"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. ISA Izvoreanu B. 524"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. ISA Izvoreanu B. 524"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea semnalelor Fiodorov I. 3-3 Aula Amdaris"
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-227": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Intelegența Artificială Astafi V. 104"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de Date 2 Saranciuc D. 101"
+            },
+            "17:00-18:30": {
+                "Odd": "lab. 0.5 ar. BD Saranciuc D. D-03",
+                "Even": "sem. BD Saranciuc D. 512",
+                "Both": null
+            },
+            "18.45-20.15": {
+                "Odd": "lab. 0.5 ar. BD Saranciuc D. 0-03",
+                "Even": null,
+                "Both": null
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program Scorohodova T. 104"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea Podduchin V. 104"
+            },
+            "18.45.20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. IA Astafi V. D-02/04"
+            }
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TMPS Cernei l. 502"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TMPS Cernei l. 502"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PS Cazac A. 505"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea sem nalelor Fiodorov l. 104"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. TMPS Poștaru A. 6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": "sem. TMPS Cernei l. 224",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. TPP Scorohodova T. 011"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Makeev N. 310"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TMPS Cernei l. 112"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antrenrenoriat Mîrza S. Boadanova S. 604"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Bogdanova S. I Mîrza S. 6-2"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-228": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": "lab. 0.5 ar. BD Saranciuc D. 427 ",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": "sem. BD Saranciuc D. 623",
+                "Even": "lab. 0.5 ar. BD Saranciuc D. 427",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Intelegența Artificială Astafi V. 104"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de Date 2 Saranciuc D. 101"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Boadanova S. Mîrza S. 613"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "IA Astafi V. 623"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program Scorohodova T. 104"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea Podduchin V. 104"
+            },
+            "18.45.20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TPP Masiutin M. D-01"
+            }
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea sem nalelor Fiodorov l. 104"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. TMPS Poștaru A. 6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": "sem. TMPP Masiutin M. 224",
+                "Even": null,
+                "Both": null
+            }
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Makeev N. 513"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. TPP Scorohodova T. 0-021 D-04"
+            },
+            "18:45:20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "0.5 ar. TPP Masiutin M. D-02"
+            }
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Cazac A. 502"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Bogdanova S. I Mîrza S. 6-2"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TPP Masiutin M. D-02"
+            }
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "TI-229": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreorenoriat Boadanova S. Mîrza S. 607"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Intelegența Artificială Astafi V. 104"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Baze de Date 2 Saranciuc D. 101"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TMPP Masiutin M. D-01"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. TMPP Masiutin M. D-01"
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea produselor program Scorohodova T. 104"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Programarea în rețea Podduchin V. 104"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea sem nalelor Fiodorov l. 104"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. TMPS Poștaru A. 6-2 Aula Henri Coandă"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": "sem. TMPP Masiutin M. 224",
+                "Both": null
+            }
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": "sem. BD Leah E 607",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PS Cazac A. 502"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "1) lab. 0.5 ar. TPP Masiutin M. 2) lab. 0.5 ar. BD Leah E 502"
+            },
+            "18:45:20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PR Makeev N. 502"
+            }
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TPP Scorohodova T. 501"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Bogdanova S. I Mîrza S. 6-2"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. IA Astafi V. 502"
+            }
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "MN-221": {
+        "Luni": {
+            "8:00-9:30": {
+                "Odd": null,
+                "Even": "Jab. Bîrnaz A. 422",
+                "Both": null
+            },
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": null,
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": "lab. Bîrnaz A. 422",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": "c. BTM Trofim V. 414",
+                "Even": "c. EM  lavorschi A. 405",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. EM  lavorschi A. 405"
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": {
+                "Odd": "lab. SIM Luoan Cr. 420",
+                "Even": "lab. Brînza M. 422",
+                "Both": null
+            },
+            "9.45-11.15": {
+                "Odd": "lab. SIM Luoan Cr. 420",
+                "Even": "lab. Brînza M. 422",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. SIM Postică V.414"
+            },
+            "13.30-15.00": {
+                "Odd": "lab. BTM 1/3ar Trofim V. 426",
+                "Even": null,
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": "lab. BTM 1/3ar Trofim V. 426",
+                "Even": null,
+                "Both": null
+            },
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme electronice incorporate Bragarenco A. 405"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. BTM Trofim V. 414"
+            },
+            "11.30-13.00": {
+                "Odd": "lab. BTM 113 ar Trofim V. 426",
+                "Even": "lab. BTM 1/3 ar Trofim V. 426",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": "lab. BTM 113 ar Trofim V. 426",
+                "Even": "lab. BTM 1/3 ar Trofim V. 426",
+                "Both": null
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. LDH Sereacov A. 402"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. SEP Sereacov A."
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Crucerescu C. Burbulea R 104"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. LDH Maslova T. 422"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. SEI Bîrnaz A. 427"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antren. Burbulea R Crucerescu C. 401"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "IBM-221": {
+        "Luni": {
+            "8:00-9:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Instrumentatie biomedicală lavorschi A. 401"
+            },
+            "9.45-1.115": {
+                "Odd": "c. Instrumentatie biomedicală lavorschi A. 405",
+                "Even": "lab. TB Luoan C. 420",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": "lab. TB Luoan C. 420",
+                "Both": null
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": "lab. SEI Bîrnaz A. 427",
+                "Even": "lab. DMDT Tuaulea V. 419",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": "lab. SEI Bîrnaz A. 427",
+                "Even": "lab. DMDT Tuaulea V. 419",
+                "Both": null
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme electronice incorporate Bragarenco A. 405"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Traductoare și Biosenzori Postică V. 401"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Disp. med. pentru diagnostic și terapie Ababii N. 414"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": "lab. IB Brînză M. 422",
+                "Even": null,
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": "lab. IB Brînză M. 422",
+                "Even": "c. Tehnici și sisteme de IM Railean S. 414",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și sisteme de IM Railean S. 414"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreprenoriat Crucerescu C. Burbulea R 104"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": {
+                "Odd": "sem. IB Brînza M. 414",
+                "Even": "lab. MSB Brînza M. 427",
+                "Both": null
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreo. Crucerescu C. Burbulea R 201"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Modelarea sistemelor biomedicale Pocaznoi l. 505"
+            },
+            "13.30-15.00": {
+                "Odd": "sem. TSIM Brînza M. 422",
+                "Even": null,
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": "sem. TSIM Brînza M. 422",
+                "Even": null,
+                "Both": null
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "IBM-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": {
+                "Odd": "c. Instrumentatie biomedicală lavorschi A. 405",
+                "Even": "sem. IB Brînza M. 404",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. Antreor. Boadanova S. Mîrza S. 203"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": "lab. DMDT Tuaulea V. 419",
+                "Even": null,
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": "lab. DMDT Tuaulea V. 419",
+                "Even": "lab. MSB Bîrnaz A. 427",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": "lab. TSIM Brînza M. 422",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": "lab. TSIM Brînza M. 422",
+                "Both": null
+            },
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme electronice incorporate Bragarenco A. 405"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Traductoare și Biosenzori Postică V. 401"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Disp. med. pentru diagnostic și terapie Ababii N. 414"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": "lab. SEI Bîrnaz M. 409",
+                "Even": null,
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": "lab. SEI Bîrnaz M. 409",
+                "Even": "c. Tehnici și sisteme de IM Railean S. 414",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Tehnici și sisteme de IM Railean S. 414"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Modelarea sistemelor biomedicale Pocaznoi l. 505"
+            },
+            "13.30-15.00": {
+                "Odd": "lab. TB Luoan C. 420",
+                "Even": "lab. IB Brînza M. 422",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": "lab. TB Luoan C. 420",
+                "Even": "lab. IB Brînza M. 422",
+                "Both": null
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Boadanova S. Mîrza S. 6-2"
+            },
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "EA-221": {
+        "Luni": {
+            "8:00-9:30": {
+                "Odd": "Jab. SEP Bîrnaz A. 422",
+                "Even": null,
+                "Both": null
+            },
+            "9.45-1.115": {
+                "Odd": "Jab. SEP Bîrnaz A. 422",
+                "Even": null,
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": "sem. SEP Sereacov A. 203",
+                "Even": "c. EM lavorschi A. 405",
+                "Both": null
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. EM lavorschi A. 405"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. SA Postică V. 414"
+            },
+            "15.15-16.45": {
+                "Odd": "lab.EM Brînza M. 422",
+                "Even": "lab. SEI A. 409",
+                "Both": null
+            },
+            "17.00-18.30": {
+                "Odd": "lab.EM Brînza M. 422",
+                "Even": "lab. SEI A. 409",
+                "Both": null
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme electronice incorporate Bragarenco A. 405"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. CPEM Ababii N. 709"
+            },
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. ASD Cretu V. 427"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. ASD Cretu V. 427"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sereacov A. 404"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Crucerescu C. Burbulea R. 104"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Antreorenoriat Crucerescu C. Burbulea R. 104"
+            },
+            "13.30-15.00": {
+                "Odd": "lab. CEM Chiriac M. 406",
+                "Even": "lab. SA Luoan C.420",
+                "Both": null
+            },
+            "15.15-16.45": {
+                "Odd": "lab. CEM Chiriac M. 406",
+                "Even": "lab. SA Luoan C.420",
+                "Both": null
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "IA-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Dubciuc D. 214"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 614"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 614"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Dubciuc D. 501"
+            }
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 101"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18:45:20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Dubciuc D. 214"
+            }
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 501"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 501"
+            }
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "IA-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Dubciuc D. 502"
+            },
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Dubciuc D. 707"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45.20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Dubciuc D. 215"
+            }
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 217"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 718"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 215"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 518"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 614"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "IA-223": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. D-02 D-04"
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 201"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 501"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 405"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 722"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 502"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 502"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 402"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "MI-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Kaousteanschi M. 513"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 224"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Kaousteanschi M. 513"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 516"
+            },
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. 310"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Munteanu V. D-03 D-04"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Kaousteanschi M. D-03 D-04"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Kaousteanschi M. D-03 D-04"
+            }
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "MI-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 718"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 707"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 217"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 217"
+            },
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Analiza Datelor Munteanu V. 5-1"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Testarea Software Prisăcaru A. 5-1"
+            },
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 217"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "AD Drabinschi N. 502"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 604"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "TS Subbotchin V. 614"
+            },
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "FAF-221": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Managementul Proiectelor Software Dumitrașcu M. 101"
+            },
+            "18.45-20.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "MPS Dumitrascu M. 118"
+            }
+        },
+        "Marți": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PWeb Străinu D. 113"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "SI Martîniuc A. 113"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Circuite și dispozitive electronice Magariu N. 310"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. CDE Litra D. 406"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. CDE Litra D. 406"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Proiectarea Web Străinu D. 101"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea semnalelor Railean S. 101"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Proiect IOT Moraru D. 115/716"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Proiect IOT Moraru D. 115/716"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme Încorporate Bragarenco A. 101"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Securitatea Umană DD Pojar D. 101"
+            },
+            "9.45-11.15": {
+                "Odd": "sem. SUDD Poiar D. 202",
+                "Even": "sem. CDE Maaariu N. 224",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Railean S. 614"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+    "FAF-222": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "MPS Dumitrascu M. 118"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Managementul Proiectelor Software Dumitrașcu M. 101"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "pWeb Străinu D. 118"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "SI Martîniuc A. 118"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "PS Railean S. 604"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Circuite și dispozitive electronice Magariu N. 310"
+            },
+            "15.15-16.45": null,
+            "17.00-18.30": null,
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Proiect IOT Malîi A. 113"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Proiectarea Web Străinu D. 101"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea semnalelor Railean S. 101"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. CDE Luoan Cr. 406"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. 0.5 ar. CDE Luoan Cr. 406"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Proiect IOT Malîi A. 719"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme Încorporate Bragarenco A. 101"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Securitatea Umană DD Pojar D. 101"
+            },
+            "9.45-11.15": {
+                "Odd": "sem. CDE Maaariu N. 224",
+                "Even": "sem. SUDD Poiar D. 202",
+                "Both": null
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Railean S. 614"
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    },
+     "FAF-223": {
+        "Luni": {
+            "8:00-9:30": null,
+            "9.45-1.115": null,
+            "11.30-13.00": null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "MPS Dumitrascu M. 310"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "SI Martîniuc A. 113"
+            },
+            "17:00-18:30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Managementul Proiectelor Software Dumitrașcu M. 101"
+            },
+            "18.45-20.15": null
+        },
+        "Marți": {
+            "8.00-9.30":null,
+            "9.45-11.15": null,
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Proiect IOT Braaarenco A. Fablab"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Circuite și dispozitive electronice Magariu N. 310"
+            },
+            "15.15-16.45":  {
+                "Odd": null,
+                "Even": null,
+                "Both": "Jab. 0.5 ar. CDE Luoan Cr. 406"
+            },
+            "17.00-18.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Jab. 0.5 ar. CDE Luoan Cr. 406"
+            },
+            "18.45.20.15": null
+        },
+        "Miercuri": {
+            "8.00-9.30": null,
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "lab. pWeb Străinu D. 118"
+            },
+            "11.30-13.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Proiectarea Web Străinu D. 101"
+            },
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Prelucrarea semnalelor Railean S. 101"
+            },
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Joi": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30-13.00":null,
+            "13.30-15.00": {
+                "Odd": null,
+                "Even": null,
+                "Both": "Proiect IOT Braaarenco A. Fablab"
+            },
+            "15.15-16.45": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Sisteme Încorporate Bragarenco A. 101"
+            },
+            "17.00-18.30": null,
+            "18:45:20.15": null
+        },
+        "Vineri": {
+            "8.00-9.30": {
+                "Odd": null,
+                "Even": null,
+                "Both": "c. Securitatea Umană DD Pojar D. 101"
+            },
+            "9.45-11.15": {
+                "Odd": null,
+                "Even": null,
+                "Both": "sem. PS Railean S. 405"
+            },
+            "11.30-13.00": {
+                "Odd": "sem. SUDD Poiar D. 202",
+                "Even": "sem. CDE Maaariu N. 402",
+                "Both": null
+            },
+            "13.30-15.00": null,
+            "15.15-16.45": null,
+            "17:00-18:30": null,
+            "18.45-20.15": null
+        },
+        "Sâmbătă": {
+            "8.00-9.30": null,
+            "9.45-11.15": null,
+            "11.30 - 13.00": null,
+            "13.30-15.00": null,
+            "15.15-16.45": null
+        }
+    }
+}
